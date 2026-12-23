@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก</title>
+</head>
+<body>
+
+  <h1>สมัครสมาชิกฟรี! รับสิทธิประโยชน์และส่วนลดมากมาย เดอะพิซซ่า คอมปะนี 1112</h1>
+  <p>กรอกข้อมูลให้ครบถ้วน ช่องที่มี * จำเป็นต้องกรอก</p>
+  
+  <fieldset>
+    <legend>สมัครสมาชิก</legend>
+  
+    <p>
+        <label for="firstname">ชื่อ *</label><br>
+        <input type="text" id="firstname" name="firstname"placeholder="ชื่อ"required>
+        
+    </p>
+    <p>
+        <label for="lastname">นามสกุล *</label><br>
+        <input type="text" id="lastname" name="lastname"placeholder="นามสกุล"required>
+    </p>
+    <p>
+        <label for="birthdate">วันเกิด *</label><br>
+        <input type="date" id="birthdate" name="birthdate" min="1900-01-01" max="2023-12-31" required>
+    </p>
+    <p>
+        <label for="email">อีเมล *</label><br>
+        <input type="email" id="email" name="email"
+        placeholder="อีเมล" required autocomplete="email">
+    </p>
+    <p>
+        <label for="password">รหัสผ่าน *</label><br>
+        <input type="password" id="password" name="password"placeholder="อย่างน้อย 6 อักษร"minlength="6" required autocomplete="new-password">
+    </p>
+    <p>
+        <label for="confirm_password">ยืนยันรหัสผ่าน *</label><br>
+        <input type="password" id="confirm_password" name="confirm_password"placeholder="ยืนยันรหัสผ่าน"minlength="6" required autocomplete="new-password">
+    </p>
+     <p>
+        <label for="phone">เบอร์โทรศัพท์ *</label><br>
+        <input type="tel" 
+               id="phone" 
+               name="phone"
+               placeholder="xxx-xxx-xxxx" 
+               pattern="0[0-9]{9}"
+               title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0"
+               required>
+    </p>
+      <p>เพศ<br>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">หญิง</label>
+        
+        <input type="radio" id="male" name="gender" value="male" required>
+        <label for="male">ชาย</label>
+        
+        <input type="radio" id="other" name="gender" value="other" checked>
+        <label for="other">ไม่ระบุ</label>
+    </p>
+    
+    
+    <p>
+        <input type="checkbox" id="promo_opt_in" name="promo_opt_in" value="yes" required>
+        <label for="promo_opt_in">ฉันสนใจและต้องการรับข้อมูลเกี่ยวกับสินค้า บริการ ของแถม ส่วนลด โปรโมชั่น และกิจกรรมที่เกี่ยวข้อง จาก 1112 Delivery และ<a href="#" target="_blank">บริษัทในเครือและแบรด์ที่เกี่ยวข้อง</a></label>
+    </p>
+    <p>
+        <button type="submit" style="background-color: #008451; color: white; border: none; border-radius: 20px; font-size: 22px;">สมัครสมาชิก</button>
+    </p>
+    </fieldset>
+    </form>
+
+</body>
+</html>
+   
+   
+
+
+
+
+ 
